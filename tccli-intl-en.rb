@@ -12,9 +12,10 @@ class TccliIntlEn < Formula
   depends_on "python@3.14"
 
   def install
-    virtualenv_create(libexec, "python3")
-    system "python3", "-m", "pip", "--python=#{libexec}/bin/python",
-                                   "install", "-v", "--ignore-installed", buildpath
+    python = "python3.14"
+    virtualenv_create(libexec, python)
+    pip = [python, "-m", "pip", "--python=#{libexec}/bin/python"]
+    system(*pip, "install", "-v", "--ignore-installed", buildpath)
     bin.install_symlink libexec/"bin/tccli", libexec/"bin/tccli_completer"
   end
 
