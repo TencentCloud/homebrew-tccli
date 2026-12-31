@@ -5,8 +5,8 @@ class TccliIntlEn < Formula
   include Language::Python::Virtualenv
   desc "Tencent Cloud API 3.0 Command Line Interface"
   homepage "https://www.tencentcloud.com/document/product/1013/33464?lang=en"
-  url "https://github.com/TencentCloud/tencentcloud-cli-intl-en/archive/3.1.229.1.tar.gz"
-  sha256 "91a78c8c18db20e7cb3421d942b21e4bc16c15175c4ea06ea030f01778ea38a0"
+  url "https://github.com/TencentCloud/tencentcloud-cli-intl-en/archive/3.1.230.1.tar.gz"
+  sha256 "2555d0c54608e4cfec491d4cd0f6ddbf560efbced57e341aa4c73067047a3dee"
   license "Apache-2.0"
 
   depends_on "python@3.14"
